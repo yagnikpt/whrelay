@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/yagnikpt/webhook-relay/internal/config"
+	"github.com/yagnikpt/whrelay/internal/config"
 )
 
 type DeviceCodeResponse struct {

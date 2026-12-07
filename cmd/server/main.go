@@ -5,9 +5,9 @@ import (
 	"net/http"
 
 	"github.com/joho/godotenv"
-	"github.com/yagnikpt/webhook-relay/internal/auth"
-	"github.com/yagnikpt/webhook-relay/internal/config"
-	"github.com/yagnikpt/webhook-relay/internal/server"
+	"github.com/yagnikpt/whrelay/internal/auth"
+	"github.com/yagnikpt/whrelay/internal/config"
+	"github.com/yagnikpt/whrelay/internal/server"
 )
 
 func main() {

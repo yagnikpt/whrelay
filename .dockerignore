@@ -1,0 +1,10 @@
+# flyctl launch added from .gitignore
+**/.vscode
+**/whrelay
+**/whrelay.exe
+**/whrelay_server
+**/whrelay_server.exe
+**/.env
+**/dist
+fly.toml
+.git

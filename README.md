@@ -2,7 +2,7 @@
 
 A lightweight, self-hosted webhook relay server written in Go. Similar to ngrok or smee.io, it allows external services (like GitHub, Stripe, etc.) to send webhooks to your local development server securely.
 
-https://github.com/user-attachments/assets/971e20fd-c11a-4efb-a876-35771962051d
+![Demo GIF](./demo.gif)
 
 ## Features
 
@@ -21,19 +21,22 @@ brew install yagnikpt/tap/whrelay
 ```
 
 ### Using Go
+
 ```bash
-go install github.com/yagnikpt/webhook-relay/cmd/whrelay@latest
+go install github.com/yagnikpt/whrelay/cmd/whrelay@latest
 ```
 
 ### From the source
 
 1. Clone the repository:
+
    ```bash
-   git clone https://github.com/yagnikpt/webhook-relay.git
+   git clone https://github.com/yagnikpt/whrelay.git
    cd webhook-relay
    ```
 
 2. Install dependencies:
+
    ```bash
    go mod tidy
    ```
