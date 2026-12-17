@@ -53,6 +53,9 @@ func ReceiveWebhookHandler(w http.ResponseWriter, r *http.Request) {
 	}
 	headers := make(map[string]string)
 	for key, values := range r.Header {
+		if key == "Content-Length" || key == "Host" {
+			continue
+		}
 		headers[key] = values[0]
 	}
 	message := map[string]any{
